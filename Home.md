@@ -1,7 +1,7 @@
 ![Jntuh App](https://user-images.githubusercontent.com/83225523/125150000-1628a200-e15a-11eb-8500-2a8b7c38fd35.png)
 
 
-Welcome to the JntuhResultsApplication wiki!
+# Welcome to the JntuhResultsApplication wiki!
 
 
 ![Screen0](https://play-lh.googleusercontent.com/lZJ7NtgJl9b6tLHUMbpLGeIf6WStUrZRHcXKV5lXc_M_k0yqOCLDnFDAuulA1rh6MMM=w720-h310-rw)
@@ -11,5 +11,5 @@ Welcome to the JntuhResultsApplication wiki!
 ![Screen4](https://play-lh.googleusercontent.com/pkgjVGZ3D5QeXnsO5oISbIzcC35suTp07v8jCx0ZVylGMPFPzo2eLE8cludQ9r_mji0=w720-h310-rw)
  
 
-Download App Available in Play Store:
+### Download App Available in Play Store:
 __https://play.google.com/store/apps/details?id=com.achievers.jntuhresults__
